@@ -1,0 +1,19 @@
+Classification Report - Proposed (Undersampled + Tuned) - CatBoost
+============================================================
+
+                precision    recall  f1-score   support
+
+      Analysis       0.15      0.53      0.23       319
+      Backdoor       0.20      0.25      0.23       307
+           DoS       0.28      0.39      0.33       761
+      Exploits       0.89      0.70      0.78      3969
+       Fuzzers       0.59      0.86      0.70      3230
+       Generic       0.92      0.84      0.88       836
+        Normal       1.00      0.80      0.89     10378
+Reconnaissance       0.77      0.80      0.79      1504
+     Shellcode       0.40      0.84      0.55       218
+         Worms       0.41      0.50      0.45        26
+
+      accuracy                           0.77     21548
+     macro avg       0.56      0.65      0.58     21548
+  weighted avg       0.84      0.77      0.79     21548

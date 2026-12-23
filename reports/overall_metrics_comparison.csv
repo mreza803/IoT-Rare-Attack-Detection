@@ -1,0 +1,9 @@
+Scenario,Model,Accuracy,Overall Precision,Overall Recall,Overall F1-Score
+Baseline (Imbalanced),Random Forest,0.8257,0.8257,0.8257,0.8225
+Baseline (Imbalanced),XGBoost,0.8198,0.8305,0.8198,0.8184
+Baseline (Imbalanced),CatBoost,0.8083,0.8111,0.8083,0.8037
+Baseline (Imbalanced),Soft Voting,0.8205,0.8282,0.8205,0.8187
+Proposed (Undersampled + Tuned),Random Forest,0.7808,0.8506,0.7808,0.8042
+Proposed (Undersampled + Tuned),XGBoost,0.7751,0.8479,0.7751,0.7978
+Proposed (Undersampled + Tuned),CatBoost,0.7659,0.8421,0.7659,0.79
+Proposed (Undersampled + Tuned),Soft Voting,0.7762,0.8514,0.7762,0.8002

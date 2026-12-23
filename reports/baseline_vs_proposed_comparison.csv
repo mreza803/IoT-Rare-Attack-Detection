@@ -1,0 +1,9 @@
+Scenario,Model,Accuracy,Macro Precision,Macro Recall,Macro F1-Score,Weighted F1-Score
+Baseline (Imbalanced),Random Forest,0.8257,0.642,0.6031,0.6149,0.8225
+Baseline (Imbalanced),XGBoost,0.8198,0.6459,0.6259,0.6165,0.8184
+Baseline (Imbalanced),CatBoost,0.8083,0.6476,0.5322,0.552,0.8037
+Baseline (Imbalanced),Soft Voting,0.8205,0.6547,0.5792,0.5959,0.8187
+Proposed (Undersampled + Tuned),Random Forest,0.7808,0.5799,0.6814,0.6085,0.8042
+Proposed (Undersampled + Tuned),XGBoost,0.7751,0.5883,0.714,0.6204,0.7978
+Proposed (Undersampled + Tuned),CatBoost,0.7659,0.5611,0.6516,0.5812,0.79
+Proposed (Undersampled + Tuned),Soft Voting,0.7762,0.5908,0.6866,0.6154,0.8002

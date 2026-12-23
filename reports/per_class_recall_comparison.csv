@@ -1,0 +1,11 @@
+Attack Category,Baseline Soft Voting Recall,Proposed Soft Voting Recall,Recall Improvement (+%)
+Analysis,0.1724,0.4232,25.08
+Backdoor,0.1433,0.2215,7.82
+DoS,0.1748,0.4244,24.96
+Exploits,0.8748,0.7188,-15.6
+Fuzzers,0.7724,0.887,11.46
+Generic,0.8313,0.8589,2.76
+Normal,0.9152,0.8029,-11.23
+Reconnaissance,0.7414,0.8045,6.31
+Shellcode,0.7431,0.9174,17.43
+Worms,0.4231,0.8077,38.46
