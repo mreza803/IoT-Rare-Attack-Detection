@@ -1,7 +1,6 @@
 # IoT-Rare-Attack-Detection
 Multiclass IoT Network Intrusion Detection using SMOTE-Tomek and Ensemble Learning
 
-# IoT Attack Detection Roadmap: Tackling Class Imbalance in UNSW-NB15
 
 A machine learning framework designed to solve severe class imbalance in IoT and network intrusion detection systems (IDS). By combining **Pre-Encoding Feature Selection**, **Targeted Majority Undersampling**, and a **Soft Voting Ensemble** (Random Forest, XGBoost, CatBoost), this project significantly boosts the detection rate (**Recall**) of rare cyber threats such as `Worms`, `Shellcode`, `DoS`, and `Analysis`.
 
